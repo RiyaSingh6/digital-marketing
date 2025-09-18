@@ -1,0 +1,79 @@
+/* Footer Container */
+.ftr {
+  background:#ededed;
+  color: #fff;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-top: 1px solid #333;
+}
+
+/* Footer Content */
+.fct {
+  display: flex;
+  justify-content: center; /* Center all sections horizontally */
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  gap: 40px; /* Space between sections */
+  text-align: center; /* Center content inside each section */
+}
+
+/* Sections */
+.abt, .lnk, .cnt {
+  flex: 1 1 250px;
+  min-width: 200px;
+}
+
+/* Section Titles */
+.abt h2, .lnk h2, .cnt h2 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #000000;
+}
+
+/* Paragraphs & Lists */
+.abt p, .cnt p, .lnk ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.6;
+  color: #000000;
+}
+
+/* Links */
+.lnk ul li {
+  margin-bottom: 10px;
+}
+
+.lnk ul li a {
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.lnk ul li a:hover {
+  color: #fff;
+}
+
+/* Footer Bottom */
+.fbt {
+  background-color: #ffffff;
+  color: #aaa;
+  padding: 15px 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fct {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .abt, .lnk, .cnt {
+    margin-bottom: 25px;
+  }
+}

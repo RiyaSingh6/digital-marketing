@@ -1,0 +1,147 @@
+/* General Styles */
+.navbar-section {
+  position:sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  border: 0.5px solid #000000;
+}
+
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  background-color: #ffffff;
+}
+
+.logo-image {
+  margin-left: 5em;
+  width: 8rem;
+  height: 5rem;
+}
+
+.navbar ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 7em;
+}
+
+.navbar ul li {
+  position: relative;
+  margin-left: 2.5rem;
+  padding-top: 10px;
+}
+
+.navbar ul li a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+}
+
+.navbar ul li a:hover {
+  font-weight: bold;
+}
+
+.nav-image {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  width: 3rem;
+  aspect-ratio: 3/2;
+  object-fit: contain;
+}
+.navbar ul li:hover .nav-image{
+  display: block;
+}the link and image has so much space between each other 
+
+
+
+/* Active State for Desktop View */
+.navbar ul li.active .nav-image {
+  display: block;
+}
+.menu-toggle{
+  display: none;
+}
+
+/* Styles for Mobile View */
+@media (max-width: 1200px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 1em;
+  }
+  .logo-container {
+    display: flex;
+    width: 100%;
+    align-items: center; /* Center items vertically */
+    position: relative; /* Ensure relative positioning for menu toggle */
+  }
+  .logo-image {
+    margin-left: 1em;
+    height: 4em;
+    width: 5em;
+  }
+  .navbar ul li:hover .nav-image{
+    display: none;
+  }
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    margin: 1rem 0 0;
+    padding: 0;
+    width: 100%;
+    max-height: calc(100vh - 150px); /* Adjust to ensure space for header */
+    overflow-y: auto; /* Enable vertical scrolling */
+  }
+
+  .navbar ul.show-menu {
+    display: flex;
+  }
+
+  .navbar ul li {
+    margin: 0;
+    padding: 1rem 0;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+
+  .navbar ul li a {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-image {
+    position: static; /* Remove absolute positioning */
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+
+  .navbar ul li.active .nav-image {
+    display: block;
+  }
+  .menu{
+    height: 4rem;
+  }
+
+  .menu-toggle {
+    display: block; /* Show menu toggle button on mobile */
+    position: absolute; /* Position relative to .logo-container */
+    right: 1rem; /* Align to the right */
+    top: 50%; /* Align vertically centered */
+    transform: translateY(-50%); /* Center vertically */
+    cursor: pointer;
+  }
+
+  
+}

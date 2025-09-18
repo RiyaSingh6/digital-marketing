@@ -1,0 +1,41 @@
+
+.heading{
+  padding-top: 2rem;
+  text-align: center;
+}
+.carousel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background: #fff;
+  padding: 20px 0;
+}
+
+.carousel-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+}
+
+.carousel-slide {
+  flex: 0 0 auto;
+  width: 200px;   /* fixed box width */
+  height: 120px;  /* fixed box height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.carousel-slide img {
+  width: 100px;
+  height: 100px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+  
+/* Animation for infinite loop */
+@keyframes scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

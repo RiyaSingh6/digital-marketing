@@ -1,0 +1,159 @@
+/* src/components/ContactUs.css */
+/* Container Styles */
+.nom {
+  height: 150vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffca09, #c2de20);
+  color: #fff;
+  padding: 1rem;
+}
+
+.contact-us {
+  max-width: 600px;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: none;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-us:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.contact-us h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2.8rem;
+  color: #333;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #ffca09;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #ffca09b0;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+  outline: none;
+}
+
+.sb {
+  display: block;
+  font-weight: bold;
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #ffca09;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.sb:hover {
+  background-color: #e0a700;
+  transform: translateY(-2px);
+}
+
+.status-message {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #28a745;
+  text-align: center;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+
+/* Animation for Status Message */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .contact-us {
+    padding: 1.5rem;
+  }
+
+  .contact-us h1 {
+    font-size: 2.2rem;
+  }
+
+  .form-group label {
+    font-size: 1rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.9rem;
+    padding: 0.7rem;
+  }
+
+  .sb {
+    font-size: 1.1rem;
+    padding: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-us {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .contact-us h1 {
+    font-size: 1.8rem;
+  }
+
+  .form-group label {
+    font-size: 0.9rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.8rem;
+    padding: 0.6rem;
+  }
+
+  .sb {
+    font-size: 1rem;
+    padding: 0.6rem;
+  }
+}

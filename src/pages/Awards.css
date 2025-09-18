@@ -1,0 +1,88 @@
+/* src/components/Awards.css */
+.awards {
+    padding: 20px 20px;
+    background-color: #f0f4f8;
+    text-align: center;
+  }
+  
+  .awards h1 {
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    color: #333;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  
+  .awards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+  
+  .award-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .award-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .award-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 2px solid ;
+  }
+  
+  .award-info {
+    padding: 20px;
+  }
+  
+  .award-info h2 {
+    margin: 0;
+    font-size: 1.8em;
+    color: #ffca09;
+    transition: color 0.3s ease;
+  }
+  
+  .award-info h2:hover {
+    color:#ffca0989;
+  }
+  
+  .award-year {
+    font-weight: bold;
+    color: #555;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+  
+  .award-info p {
+    margin: 10px 0;
+    color: #666;
+    font-size: 1.1em;
+    line-height: 1.6;
+  }
+  
+  .award-info a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #fff;
+    background-color: #8f9409;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .award-info a:hover {
+    background-color: #eeee06;
+    transform: scale(1.05);
+  }
+  

@@ -1,0 +1,47 @@
+
+.flexContainer {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.flexBox {
+  width: 300px;
+  height: auto;
+  color: rgb(255, 255, 255);
+  text-align: left;
+  line-height: 40px;
+  padding: 40px;
+  border-top-left-radius: 30px;
+  margin: 3rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.flexBox p {
+  flex-grow: 1; /* Pushes the image to the end */
+}
+
+.flexBox:nth-child(1) {
+  background: linear-gradient(#c38dbc, #ee7edd);
+}
+
+.flexBox:nth-child(2) {
+  background: linear-gradient(#c38dbc, #ef76dd);
+}
+
+.flexBox:nth-child(3) {
+  background: linear-gradient(#c38dbc, #da68c9);
+}
+
+.hero {
+  max-width: 100%; /* Ensures the image is responsive */
+  height: auto; /* Maintains aspect ratio */
+  object-fit: contain;
+  margin-top: 20px; /* Adds space between text and image */
+}

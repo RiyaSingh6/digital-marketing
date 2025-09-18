@@ -1,0 +1,72 @@
+.container {
+    position: relative;
+    width: 100%;
+    margin-top: auto;
+}
+  
+  .image {
+    display: block;
+    width: 100%;
+    height: 500px; /* Adjust as needed */
+    transition: opacity 0.5s ease;
+  }
+  
+  .image.hovered {
+    opacity: 0.5; /* Adjust the opacity to create a smoother transition */
+  }
+  
+  .text-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-left: 7rem;
+    align-items: right;
+    justify-content:center;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(2rem, 1rem + 2vw, 6rem);
+    color: rgb(11, 11, 11);
+    background-color: rgba(0, 0, 0, 0);
+    overflow: hidden; /* Prevents overflow issues */
+    box-sizing: border-box; /* Ensures padding and border are included in the width and height */
+  }
+  .container, .image {
+    box-sizing: border-box; /* Ensures padding and border are included in the width and height */
+  }
+  
+  @media (max-width: 2000px) {
+    .text-overlay {
+      padding-top: 12rem; /* Reduce padding on smaller screens */
+      font-size: clamp(1.5rem, 1rem + 2vw, 5rem); /* Adjust font size for smaller screens */
+      justify-content: flex-start;
+    }
+  
+  }
+  
+  @media (max-width: 480px) {
+    .text-overlay {
+      padding-top: 15rem; /* Further reduce padding for mobile devices */
+      font-size: clamp(1.2rem, 0.8rem + 2vw, 4rem); /* Further adjust font size for small screens */
+      justify-content: flex-start; /* Align content closer to the top on small screens */
+    }
+  }
+  
+  .superbold {
+    font-weight: 900;
+    text-decoration: none;
+    color: rgb(11, 11, 11); /* To match the existing color */
+  }
+  
+  .superbold:hover {
+    background:#ffffff7c;
+  }
+  .hidden {
+    visibility: hidden;
+  }
+  .hidden:hover {
+    visibility: visible;
+  }
+  
